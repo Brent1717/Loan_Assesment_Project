@@ -1,0 +1,32 @@
+# .NET build output
+**/bin/
+**/obj/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# IDE and operating system files
+.vs/
+.idea/
+.vscode/
+.DS_Store
+*.user
+*.suo
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pfx
+*.p12
+*.key
+
+# Logs
+*.log

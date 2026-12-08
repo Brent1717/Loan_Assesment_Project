@@ -1,0 +1,66 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #172c3e;
+  background: #f3f6f9;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+}
+
+.dataset {
+  margin-block: 2rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid #becbd6;
+  border-radius: 0.5rem;
+  background: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+th {
+  background: #17364d;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #edf3f8;
+}
+
+.balance {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+[role='alert'] {
+  color: #a32020;
+}
